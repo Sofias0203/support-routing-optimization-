@@ -1,5 +1,5 @@
-,cost,cost,waiting_proxy,waiting_proxy,escalation_rate,escalation_rate,capacity_violation,capacity_violation,total_tickets,total_tickets
-,mean,std,mean,std,mean,std,mean,std,mean,std
-strategy,,,,,,,,,,
-Базовая стратегия,31553.016,7222.118,48.954,5.801,0.087,0.011,99.61,15.613,698.806,26.221
-Оптимизация,11654.356,3853.146,15.246,2.339,0.156,0.013,39.178,20.542,699.106,23.807
+,cost,cost,direct_and_congestion_cost,direct_and_congestion_cost,overload_penalty,overload_penalty,waiting_proxy,waiting_proxy,escalation_rate,escalation_rate,capacity_violation,capacity_violation,total_tickets,total_tickets
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+strategy,,,,,,,,,,,,,,
+Базовая стратегия,31553.016,7222.118,5262.03,365.447,26290.986,7068.031,48.954,5.801,0.087,0.011,99.61,15.613,698.806,26.221
+Оптимизация,21404.358,7365.139,5847.552,426.823,15556.806,7046.437,22.645,3.313,0.099,0.011,73.126,17.764,701.614,26.108
